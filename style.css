@@ -271,3 +271,42 @@ header {
         padding: 10px 16px;
     }
 }
+/* Faixa superior: desaparece normalmente durante a rolagem */
+.faixa-superior {
+    background-color: #F5F2B8;
+}
+
+/* Faixa intermediária: continua visível */
+header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background-color: #ffffff;
+
+    /* arredonda somente a parte superior */
+    border-radius: 32px 32px 0 0;
+}
+
+/* Cria três colunas para manter Boldrini realmente centralizado */
+.header-conteudo {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 24px;
+}
+
+/* Marca no centro */
+.header-conteudo .marca {
+    grid-column: 2;
+    font-size: 32px;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* Navegação no lado direito */
+.header-conteudo nav {
+    grid-column: 3;
+    justify-self: end;
+}
