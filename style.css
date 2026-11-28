@@ -233,3 +233,41 @@ footer {
         transition: none;
     }
 }
+
+.faixa-superior {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+    padding: 14px 24px;
+    background-color: #F5F2B8;
+    text-align: center;
+}
+
+.faixa-superior p {
+    margin: 0;
+    font-size: 16px;
+}
+
+.faixa-superior a {
+    padding: 8px 16px;
+    background-color: rgba(255, 255, 255, 0.4);
+    border-radius: 999px;
+    font-weight: bold;
+}
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background-color: #f7f5ef;
+    transition: box-shadow 250ms ease;
+}
+
+@media (max-width: 640px) {
+    .faixa-superior {
+        flex-direction: column;
+        gap: 6px;
+        padding: 10px 16px;
+    }
+}
