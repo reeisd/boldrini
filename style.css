@@ -310,3 +310,28 @@ header {
     grid-column: 3;
     justify-self: end;
 }
+/* Faz o conteúdo aproveitar quase toda a largura da tela */
+main,
+footer {
+    max-width: none;
+    width: auto;
+    margin: 0;
+    padding-left: clamp(20px, 2vw, 48px);
+    padding-right: clamp(20px, 2vw, 48px);
+}
+
+/* Amplia também o conteúdo do cabeçalho */
+.header-conteudo {
+    max-width: none;
+    padding-left: clamp(20px, 2vw, 48px);
+    padding-right: clamp(20px, 2vw, 48px);
+}
+
+/* Os dois cards ocupam toda a largura disponível */
+.tratamentos-grid {
+    width: 100%;
+}
+
+.tratamento {
+    min-height: 320px;
+}
